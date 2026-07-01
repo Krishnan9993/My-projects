@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYZ University - Registration</title>
+
+    <link rel="stylesheet" href="registration.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div id="main">
+        <div id="header">
+            <div id="part1"><img src="logo.png" width="100px" height="100hv">
+            </div>
+            <div id="part2" style="font-size: xx-large;">
+                <h1>XYZ University</h1>
+            </div>
+        </div>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter Your Full Name" required>
+        </div>
+
+        <div class="input-box">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter Your Email" required>
+        </div>
+
+        <div class="input-box">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter Mobile Number" required>
+        </div>
+
+        <div class="input-box">
+            <label>Date of Birth</label>
+            <input type="date" required>
+        </div>
+
+        <div class="input-box">
+            <label>Gender</label>
+
+            <div class="gender">
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+                <label><input type="radio" name="gender"> Other</label>
+            </div>
+
+        </div>
+
+        <div class="input-box">
+            <label>Select Course</label>
+
+            <select required>
+
+                <option>Select Course</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Tech</option>
+                <option>B.Com</option>
+                <option>MCA</option>
+                <option>MBA</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-box">
+            <label>Address</label>
+
+            <textarea rows="4" placeholder="Enter Your Address"></textarea>
+
+        </div>
+
+        <div class="input-box">
+            <label>Upload Photo</label>
+
+            <input type="file">
+
+        </div>
+
+        <button type="submit">Register Now</button>
+
+    </form>
+
+</div>
+    <footer>Designed by Krishna</footer>
+</body>
+</html>
